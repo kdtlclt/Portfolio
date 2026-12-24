@@ -8,6 +8,14 @@
 		<!-- RSS feed for Manic Frenzy. This will only include new content and major updates to the site. No tiny fixes etc. -->
 		
 		<item>
+			<title>New character art</title>
+			<link>https://manicfrenzy.neocities.org/camp/central-campsite/</link>
+			<guid>https://manicfrenzy.neocities.org/camp/central-campsite/ocAssets/toxin/toxin-calendar.gif</guid>
+			<description>New drawing of Toxin on the Character Camp</description>
+			<pubDate>24 Dec 2026 11:55:00 +0200</pubDate>
+		</item>
+
+		<item>
 			<title>Really Simple Syndication</title>
 			<link>https://manicfrenzy.neocities.org/brain/personal-brain/rss/</link>
 			<guid>https://manicfrenzy.neocities.org/brain/personal-brain/rss/</guid>

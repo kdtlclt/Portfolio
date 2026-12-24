@@ -530,7 +530,8 @@ const ocs = {
 		artfight: "https://artfight.net/character/11087312.toxin",
 		size: 1,
 		images: [
-			"../ocAssets/toxin/toxic.png"
+			"../ocAssets/toxin/toxic.png",
+			"../ocAssets/toxin/toxin-calendar.gif"
 		]
 	},
 	mist: {
